@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)  (format=lualatex 2026.10.1)  10 DEC 2026 13:35
+This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)  (format=lualatex 2026.10.1)  10 DEC 2026 13:54
  restricted system commands enabled.
  file:line:error style messages enabled.
 **resume.tex
@@ -525,14 +525,14 @@ LaTeX Font Info:    ... okay on input line 47.
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: 
 * h-part:(L,W,R)=(39.83368pt, 517.84052pt, 39.83368pt)
-* v-part:(T,H,B)=(31.2982pt, 785.2959pt, 28.45274pt)
+* v-part:(T,H,B)=(29.87547pt, 786.71863pt, 28.45274pt)
 * \paperwidth=597.50787pt
 * \paperheight=845.04684pt
 * \textwidth=517.84052pt
-* \textheight=785.2959pt
+* \textheight=786.71863pt
 * \oddsidemargin=-32.43631pt
 * \evensidemargin=-32.43631pt
-* \topmargin=-77.97179pt
+* \topmargin=-79.39452pt
 * \headheight=12.0pt
 * \headsep=25.0pt
 * \topskip=10.0pt
@@ -654,14 +654,14 @@ Package hyperref Info: Link coloring ON on input line 47.
 \openout3 = resume.out
 Package babel Info: Main language set to 'english'.
 
-Underfull \hbox (badness 1127) in paragraph at lines 79--79
-[]|\TU/NotoSans(0)/b/n/9.3 End-to-End MLOps Pipeline: Multi-Horizon Bit-coin Pri
-ce
+Underfull \hbox (badness 10000) in paragraph at lines 82--82
+[]|\TU/NotoSans(0)/b/n/9.3 End-to-End MLOps Pipeline: Bit-coin Price Pre-dic-tio
+n
  []
 
 [1
 
-{/opt/texlive/texdir/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
+{/opt/texlive/texdir/texmf-var/fonts/map/pdftex/updmap/pdftex.map}] [2]
 (./resume.aux)
  ***********
 LaTeX2e <2026-06-01>
@@ -670,7 +670,7 @@ L3 programming layer <2026-09-09>
 
 
 LaTeX Font Warning: Size substitutions with differences
-(Font)              up to 0.5pt have occurred.
+(Font)              up to 0.49004pt have occurred.
 
 
 Package rerunfilecheck Warning: File `resume.out' has changed.
@@ -681,29 +681,34 @@ Package rerunfilecheck Info: Checksums for `resume.out':
 (rerunfilecheck)             Before: <no file>
 (rerunfilecheck)             After:  D41D8CD98F00B204E9800998ECF8427E;0.
 )
+(\end occurred inside a group at level 1)
+
+### simple group (level 1) entered at line 78 ({)
+### bottom level
 
 Here is how much of LuaTeX's memory you used:
- 13756 strings out of 475604
- 195389,953878 words of node,token memory allocated
- 852 words of node memory still in use:
-   3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 165 attribute, 52 glue_spe
-c, 56 attribute_list, 1 write nodes
-   avail lists: 1:2,2:22474,3:328,4:282,5:594,6:130,7:13885,8:4,9:936,10:11,11:1
-166
- 36506 multiletter control sequences out of 65536+600000
- 66 fonts using 19206975 bytes
- 71i,9n,98p,488b,379s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 13758 strings out of 475604
+ 244237,953878 words of node,token memory allocated
+ 898 words of node memory still in use:
+   4 hlist, 1 vlist, 2 rule, 2 glue, 3 kern, 1 glyph, 168 attribute, 56 glue_spe
+c, 57 attribute_list, 1 write nodes
+   avail lists: 1:1,2:27091,3:398,4:350,5:704,6:136,7:15928,8:5,9:911,10:11,11:1
+396
+ 36507 multiletter control sequences out of 65536+600000
+ 67 fonts using 19805863 bytes
+ 71i,9n,98p,506b,444s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </opt/texlive/texdir/texmf-dist/fonts/truetype/google/noto/NotoSans-BoldItalic.t
 tf></opt/texlive/texdir/texmf-dist/fonts/truetype/google/noto/NotoSans-Italic.tt
 f></opt/texlive/texdir/texmf-dist/fonts/truetype/google/noto/NotoSans-Regular.tt
 f></opt/texlive/texdir/texmf-dist/fonts/truetype/google/noto/NotoSans-Bold.ttf><
 /opt/texlive/texdir/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></opt/te
 xlive/texdir/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></opt/texlive/te
-xdir/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb>
-Output written on resume.pdf (1 page, 79626 bytes).
+xdir/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></opt/texlive/texdir/tex
+mf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb>
+Output written on resume.pdf (2 pages, 90287 bytes).
 
-PDF statistics: 61 PDF objects out of 1000 (max. 8388607)
- 39 compressed objects within 1 object stream
- 2 named destinations out of 1000 (max. 1048576)
+PDF statistics: 82 PDF objects out of 1000 (max. 8388607)
+ 49 compressed objects within 1 object stream
+ 3 named destinations out of 1000 (max. 1048576)
  1 words of extra memory for PDF output out of 10000 (max. 100000000)
 
