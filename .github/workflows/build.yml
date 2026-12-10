@@ -15,7 +15,7 @@ jobs:
         uses: xu-cheng/latex-action@v3
         with:
           root_file: resume.tex
-          compiler: xelatex
+          compiler: lualatex
       - name: Deploy PDF to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
         with:
