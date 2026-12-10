@@ -1,0 +1,145 @@
+\documentclass[10pt, a4paper]{article}
+
+\usepackage[a4paper, top=1.1cm, bottom=1.0cm, left=1.4cm, right=1.4cm]{geometry}
+\usepackage{fontspec}
+\usepackage[english, bidi=basic, provide=*]{babel}
+\babelprovide[import, onchar=ids fonts]{english}
+\babelfont{rm}{Noto Sans}
+
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage[table]{xcolor}
+\usepackage{hyperref}
+
+\definecolor{primary}{HTML}{1E3A8A}
+\definecolor{accent}{HTML}{0284C7}
+\definecolor{textdark}{HTML}{1E293B}
+\definecolor{textmuted}{HTML}{475569}
+
+\hypersetup{
+    colorlinks=true,
+    urlcolor=primary,
+    linkcolor=primary,
+    pdfauthor={Erza Hanif Pramudita Hanggara},
+    pdftitle={Resume - Erza Hanif Pramudita Hanggara}
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\color{textdark}
+
+\newcommand{\resumesection}[1]{%
+    \vspace{6pt}%
+    {\fontsize{10.5}{12.5}\selectfont\bfseries\color{primary}\MakeUppercase{#1}}\par
+    \vspace{1.5pt}%
+    {\color{accent}\hrule height 0.9pt}%
+    \vspace{4pt}%
+}
+
+\setlist[itemize]{
+    leftmargin=12pt,
+    topsep=1.5pt,
+    itemsep=1.5pt,
+    parsep=0pt,
+    partopsep=0pt
+}
+
+\begin{document}
+
+% --- HEADER ---
+\begin{center}
+    {\fontsize{17}{20}\selectfont\bfseries\color{primary} ERZA HANIF PRAMUDITA HANGGARA}\\[2pt]
+    {\fontsize{9.8}{11.8}\selectfont\bfseries\color{accent} AI / Machine Learning Engineer \& Data Engineer Intern Applicant}\\[3pt]
+    {\fontsize{9}{11.5}\selectfont
+    Malang, East Java, Indonesia \textbullet\ +62 895-3003-0069 \textbullet\ \href{mailto:erzahanif11@gmail.com}{erzahanif11@gmail.com}\\
+    LinkedIn: \href{https://www.linkedin.com/in/erza-hanif}{linkedin.com/in/erza-hanif} \textbullet\ GitHub: \href{https://github.com/erzahanif11}{github.com/erzahanif11} \textbullet\ Portfolio: \href{https://erzahanif11.itch.io/}{erzahanif11.itch.io}}
+\end{center}
+\vspace{2pt}
+{\color{primary}\hrule height 1.3pt}
+
+% --- PROFESSIONAL SUMMARY ---
+\resumesection{Professional Summary}
+{\fontsize{9.5}{12.5}\selectfont
+Undergraduate Informatics Engineering student at the Faculty of Computer Science (FILKOM), Universitas Brawijaya (\textbf{Cumulative GPA: 3.92 / 4.00}), specializing in \textbf{Artificial Intelligence, Machine Learning, and Data Engineering}. Experienced in building end-to-end ML pipelines, automated data ingestion workflows, predictive modeling, and containerized model serving using Python, SQL, FastAPI, Docker, MLflow, DVC, and Prefect.\par}
+
+% --- EDUCATION ---
+\resumesection{Education}
+{\fontsize{9.5}{12}\selectfont
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{Universitas Brawijaya --- Faculty of Computer Science (FILKOM)} & \textbf{Aug 2024 -- Feb 2028 (Expected)} \\
+    \textit{\color{textmuted}Bachelor of Informatics Engineering (S1 Teknik Informatika) \textbullet\ \textbf{Cumulative GPA: 3.92 / 4.00}} & \textit{\color{textmuted}Malang, Indonesia}
+\end{tabularx}\par}
+
+% --- AI, ML & DATA ENGINEERING PROJECTS ---
+\resumesection{AI, Machine Learning \& Data Engineering Projects}
+{\fontsize{9.3}{11.8}\selectfont
+
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{End-to-End MLOps Pipeline: Multi-Horizon Bitcoin Price Prediction} & \textit{\color{textmuted}Python, FastAPI, Docker, MLflow, DVC, MinIO, Prometheus}
+\end{tabularx}
+\begin{itemize}
+    \item Architected a reproducible multi-horizon (1h--24h) forecasting pipeline ingesting hourly CoinGecko market data with automated time-series feature engineering and data/artifact versioning via DVC and MinIO.
+    \item Tracked experiments and model registry in MLflow, deploying a containerized FastAPI inference endpoint monitored in real time with Prometheus metrics.
+\end{itemize}
+\vspace{3.5pt}
+
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{Automated Multi-Source Data Ingestion Pipeline} & \textit{\color{textmuted}Python, Prefect, Pandas, Apache Parquet, REST APIs}
+\end{tabularx}
+\begin{itemize}
+    \item Built orchestrated ETL workflows using Prefect to ingest, validate, and standardize large-scale NYC TLC trip records (Parquet) and Open-Meteo weather feeds (JSON) into partitioned Bronze and Static lakehouse layers.
+\end{itemize}
+\vspace{3.5pt}
+
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{Low-Light Image Enhancement \& Predictive Churn Modeling Research} & \textit{\color{textmuted}Python, PyTorch, XGBoost, Scikit-Learn, SHAP}
+\end{tabularx}
+\begin{itemize}
+    \item Enhanced the HVI-CIDNet computer vision architecture with selective CIELAB chrominance blending on the LOLv1 benchmark, evaluated across CIEDE2000 ($\Delta E_{00}$), PSNR, and SSIM metrics.
+    \item Designed an interpretable player churn prediction framework on WoWAH behavioral data utilizing XGBoost, Nested Stratified K-Fold cross-validation, and SHAP feature attribution.
+\end{itemize}\par}
+
+% --- TECHNICAL & ACADEMIC EXPERIENCE ---
+\resumesection{Technical \& Academic Experience}
+{\fontsize{9.3}{11.8}\selectfont
+
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{Laboratory Teaching Assistant --- Object-Oriented Programming} & \textbf{Feb 2026 -- May 2026} \\
+    \textit{\color{textmuted}Faculty of Computer Science (FILKOM), Universitas Brawijaya} & \textit{\color{textmuted}Malang, Indonesia}
+\end{tabularx}
+\begin{itemize}
+    \item Mentored undergraduate Informatics Engineering students during weekly laboratory practicums on OOP principles, algorithmic problem solving, and clean software architecture while evaluating lab reports and coding exams.
+\end{itemize}
+\vspace{3.5pt}
+
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{Game Engineer Staff \& Game Hub Lead (Infrastructure Technology Division)} & \textbf{Feb 2025 -- Dec 2026} \\
+    \textit{\color{textmuted}Raion Community (FILKOM UB) \textbullet\ Promoted from Intern (Feb 2025) \& Game Programmer (Mar 2025)} & \textit{\color{textmuted}Malang, Indonesia}
+\end{tabularx}
+\begin{itemize}
+    \item Managed release pipelines, version control, and technical publishing operations for the organization's official game hub while engineering modular software architecture across iterative sprints.
+\end{itemize}\par}
+
+% --- PUBLICATION & HONORS ---
+\resumesection{Publication \& Honors}
+{\fontsize{9.3}{11.8}\selectfont
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{Relational Database Model Design for Logistics and Shipment Tracking Systems} & \textbf{Oct 2026} \\
+    \textit{\color{textmuted}Journal of Technology and Informatics (JoTI), Vol. 8, No. 2 \textbullet\ Peer-Reviewed Publication} & \textit{\color{textmuted}SQL Server, 3NF}
+\end{tabularx}
+\begin{itemize}
+    \item Normalized a 6,880-record logistics dataset into 3NF on Microsoft SQL Server and benchmarked SQL query performance across up to 1,000,000 simulated shipment records.
+    \item \textbf{Awards:} 2nd Place Game Development --- Raion Hackjam 2025 \textbullet\ Top 60 Student Category --- GAMESEED 2025.
+\end{itemize}\par}
+
+% --- TECHNICAL SKILLS & CERTIFICATIONS ---
+\resumesection{Technical Skills \& Certifications}
+{\fontsize{9.3}{11.8}\selectfont
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+    \textbf{\color{primary}Languages \& Databases:} & Python, SQL (T-SQL, PostgreSQL, Microsoft SQL Server), Kotlin, C\#, Java, JavaScript \\[1.5pt]
+    \textbf{\color{primary}AI, ML \& Data:} & Pandas, NumPy, SciPy, Scikit-Learn, XGBoost, PyTorch, SHAP, Prefect, ETL/ELT Pipelines \\[1.5pt]
+    \textbf{\color{primary}MLOps \& Backend:} & FastAPI, Uvicorn, Docker, MLflow, DVC, MinIO, Prometheus, Git/GitHub, REST APIs \\[1.5pt]
+    \textbf{\color{primary}Certifications:} & AWS Academy Graduate -- Data Engineering; IDCamp 2025 AI Back-End Developer (Dicoding); SOI Asia -- Understanding the Internet; Cybersecurity Fundamentals.
+\end{tabularx}\par}
+
+\end{document}
