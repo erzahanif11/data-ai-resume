@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)  (format=lualatex 2026.10.1)  10 DEC 2026 13:18
+This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)  (format=lualatex 2026.10.1)  10 DEC 2026 13:35
  restricted system commands enabled.
  file:line:error style messages enabled.
 **resume.tex
@@ -684,12 +684,12 @@ Package rerunfilecheck Info: Checksums for `resume.out':
 
 Here is how much of LuaTeX's memory you used:
  13756 strings out of 475604
- 195393,953878 words of node,token memory allocated
+ 195389,953878 words of node,token memory allocated
  852 words of node memory still in use:
    3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 165 attribute, 52 glue_spe
 c, 56 attribute_list, 1 write nodes
-   avail lists: 1:2,2:23625,3:343,4:288,5:636,6:133,7:14710,8:4,9:951,10:11,11:1
-244
+   avail lists: 1:2,2:22474,3:328,4:282,5:594,6:130,7:13885,8:4,9:936,10:11,11:1
+166
  36506 multiletter control sequences out of 65536+600000
  66 fonts using 19206975 bytes
  71i,9n,98p,488b,379s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -700,7 +700,7 @@ f></opt/texlive/texdir/texmf-dist/fonts/truetype/google/noto/NotoSans-Bold.ttf><
 /opt/texlive/texdir/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></opt/te
 xlive/texdir/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></opt/texlive/te
 xdir/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb>
-Output written on resume.pdf (1 page, 79997 bytes).
+Output written on resume.pdf (1 page, 79626 bytes).
 
 PDF statistics: 61 PDF objects out of 1000 (max. 8388607)
  39 compressed objects within 1 object stream
